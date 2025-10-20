@@ -12,7 +12,7 @@ namespace Adapter
     //RectangleAdapter, která umožní použít LegacyRectangle jako objekt typu Shape.
 
 
-
+    //
 
 
 

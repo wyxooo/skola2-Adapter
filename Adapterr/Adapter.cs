@@ -15,7 +15,7 @@ namespace Program
             DrawingApp app = new DrawingApp(adaptedRectangle);
             app.render();
 
-
+            //
 
         }
     }
